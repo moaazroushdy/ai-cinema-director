@@ -11,6 +11,7 @@
 ## التشغيل السريع مع أي AI Agent
 ضع هذا المجلد داخل `.claude/skills/` أو أعطه لـ Gemini / Claude كمرجع، ثم اكتب:
 - **لإنتاج قصة جديدة:** `"استخدم ai-cinema-director وحوّل هذه القصة لفيلم [المدة] ثانية على [Google Flow / Seedance]."`
+- **لأي قرار في أي مرحلة:** «شغّل best-change-council على <القرار>» — يقرر وينفذ والبايبلاين يكمل من نفس النقطة.
 - **لتصحيح نطق وتكوين برومبتات جاهزة:** `"مرّر هذه البرومبتات على skill 02 و03 و04 و06 وصلّحها."`
 
 ## البنية
@@ -43,6 +44,8 @@
 - Character Sheet/CHARACTERS في كل أكونت وكل كليب، آخر فريم = Start Frame، Bridge Frame عند تبديل أكونت.
 - 360p ثم upscale للنهائي (إلا لو أمر المالك بغيره). موسيقى بأمره فقط.
 - عربي مشوّه = فيتو. سكور المحلل تقرير فقط حتى المعايرة.
+- **يكمل للآخر ما يقفش:** المالك يعطي خطة؛ [`skills/best-change-council`](skills/best-change-council/SKILL.md) (مجلس أفضل تغيير للسياق) يقرر كل قرار مادي (فرضيات←نقد عدائي←قصّ فيتوات←أفضل ناجٍ) وينفذ حتى النشر والقياس، بلا توقف لموافقة. النقاش خاص، الخلاصة فقط في `DECISIONS.md`. يوقف فقط بلوكر خارجي حقيقي.
+- **قانون التعديل الأدنى:** خطة/نهاية/شخصيات/ستايل المالك مصدر الحقيقة؛ أصغر إصلاح يصلح البوابة (إعادة ترتيب الموجود > الاختراع، تقسيم > إعادة كتابة، تشكيل > تغيير معنى)، وهو معيار تقييم داخل المجلس لا سبب توقف.
 
 ## ملاحظة الدمج — 2026-12-21 (Merge note)
 دُمجت حزمة الـ7 مهارات المرقّمة + السكربتين في هذا الريبو **دمجًا لا استبدالًا**: المهارات العميقة الثلاث والبايبلاين القائم لم تُحذف ولم تُختصر.
@@ -74,4 +77,4 @@
 - `skills/viral/` — **138 مهارة** من viral-video-system بأسمائها + `emotions/` (14 ملف مشاعر).
 - `skills/viral-core/` — 11 مهارة أساسية منسوخة (hook-taxonomy-mandatory، viral-thumbnails، legendary-viral-shorts، full-cartoon-film-rehook-system، captions-artistry، retention-by-action، retention-satisfaction-signals، viral-mechanism-router، viral-probability-gate، incomplete-list-open-loop، virality-analyzer-pipeline)؛ و`keyword-outlier-recommendations` + `trending-caption-motion` نسختهما القانونية الواحدة في `skills/viral/` (مكررتان حرفيًا فلم تُنسخا مرتين).
 - قوالب فايرل: `templates/GEMINI_HOLLYWOOD_VIRAL_V3.md` + `templates/VIDEO_BRIEF.md`.
-- **المجاميع الكلية الآن:** 163 مهارة (14 سينمائية + 138 فايرل + 11 أساسية) + 14 مشاعر · 4 سكربتات · 6 قوالب.
+- **المجاميع الكلية الآن:** 164 مهارة (14 سينمائية + 138 فايرل + 11 أساسية + best-change-council) + 14 مشاعر · 4 سكربتات · 6 قوالب.

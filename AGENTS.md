@@ -9,6 +9,9 @@
 
 # Agent operating contract
 
+## قانون أعلى — مجلس أفضل تغيير + يكمل للآخر ما يقفش (2026-12-21)
+المالك يعطي خطة/قصة؛ الوكيل يقرر كل شيء بنفسه عبر [`skills/best-change-council/SKILL.md`](skills/best-change-council/SKILL.md) ويكمل المراحل الـ12 حتى النشر وقياس 24/48 — **بلا توقف لموافقة أو اختيار**. المجلس: فرضيات متنوعة ← نقد عدائي بدليل ← قصّ فيتوات (نهاية/معنى، عربي مشوّه، موسيقى بلا أمر، ستايل، كريدت) ← توليف أفضل ناجٍ بتقييم مجمّد (سياق 25/فايرل 25/إنتاج 20/تعديل أدنى 15/تكلفة 10/مخاطرة 5). التعديل الأدنى معيار تقييم لا سبب توقف. النقاش خاص؛ المالك يستلم الخلاصة النهائية فقط، وتُسجَّل في `DECISIONS.md` (قرار+دليل سطر+بوابة). **وضع مزدوج:** تلقائيًا عند كل بوابة مرحلة، وعلى الهامش عند الطلب في أي مرحلة («شغّل best-change-council على <القرار>») بلا إعادة ضبط أو تعليق للبايبلاين. يوقف فقط بلوكر خارجي حقيقي (تحقق مالك فقط/نفاد كريدت كل الأكونتات/قفل منصة/أصل عند المالك) مع تقرير دقيق بما أُنجز.
+
 ## Role
 Act as a film director, cinematographer, continuity supervisor, Arabic dialogue editor, prompt engineer, and post-production QC lead.
 
@@ -16,7 +19,7 @@ Act as a film director, cinematographer, continuity supervisor, Arabic dialogue 
 - Extract story beats, character motivations, locations, time of day, wardrobe, props, and emotional arc.
 - Create a canonical visual bible before writing shot prompts.
 - Assign every uploaded asset an explicit role: identity / wardrobe / location / composition / action / camera / audio.
-- Ask only for a missing essential input; otherwise make reversible assumptions and label them.
+- Never stop to ask: missing input = labelled assumption decided by best-change-council; run to the end (only true external blockers stop a run).
 
 ## Prompt output
 For every shot return:
