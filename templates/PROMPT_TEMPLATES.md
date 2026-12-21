@@ -285,3 +285,5 @@ No text, no letters, no words, no watermark, no logo.
 شغّل `python3 scripts/tashkeel_lint.py <ملف البرومبتات>` — خروج غير
 صفري = إصلاح قبل الكريدت. آية على الشاشة: نص موثق ورقم معزول
 `(النجم: ٣٩)`؛ تلاوة في المونتاج: تجميد صورة وصمت حولها.
+
+> عربي منطوق: كتابة صوتية مصرية (قاف عامية همزة `هَتْإِبِلْ`، ة `جُوَّا/هْ`، `أَنَا بَـ`/`بِتِـ`/`بِيِـ`، واو عطف `وَ`، لا `...`) — مرجع `skills/arabic-tashkeel-prompts/references/egyptian-tashkeel-rules.md` §12، وافحص بـ`scripts/arabic_text.py --strict-egyptian` قبل التوليد. الكابشن إملاء طبيعي منفصل.
