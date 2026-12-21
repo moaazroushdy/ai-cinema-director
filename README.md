@@ -32,6 +32,9 @@
 - `skills/character-beauty-law/` — جمال الشخصية أولًا، روبريك بروف فريم متوسط ≥8 ولا محور <7 قبل الكريدت (مراحل 3–5).
 - `skills/natural-colour-palettes/` (+ `references/palette-families.md`) — مكتبة باليتات طبيعية 60/30/10 بهيكسات مقفلة وقياس vivid-but-natural (مراحل 3–4).
 - `skills/anti-robotic-natural-motion/` — حركة طبيعية ضد الروبوتية، تسري على شخصيات Flow بلغة برومبت صريحة وبوابة فريمات (مراحل 4–6).
+- `skills/professional-rig-anatomy/` — تشريح/ريج احترافي: نسب H، مفاصل، كف/إبهام، تثبيت قدمين، حركة ديزني-12 (مراحل 3–6؛ رفض v3 2026-12-21).
+- `skills/camera-framing-distribution/` — توزيع أحجام: واسع>=25%، متوسط>=35%، قريب<=15%، خط عين/مناطق نص (مرحلة 4+7).
+- `skills/drawing-beauty-proof-gate/` — بروف رسمة قبل الكريدت: avg>=8، لا محور<7، تشريح+كف>=8 (مراحل 3–4).
 - مدموجة بلا تكرار: تنويع زوايا الكاميرا داخل `skills/hollywood-camera-4cam/` §11، توصيل التشكيل/المصري/الآيات داخل `skills/arabic-tashkeel-prompts/` §13، أقفال الجمال/اللون/الحركة/الزاوية داخل `skills/continuity-transition/` §14 (+ إحالة في `continuity-director`).
 
 ### المهارات المرقّمة 01–07 (بوابات سريعة، دُمجت 2026-12-21)
