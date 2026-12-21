@@ -66,12 +66,12 @@
 
 ## المرحلة 7 — المونتاج والصوت
 
-- المهارات: `montage-editing`/`professional-montage-editing` + `captions-artistry` + `trending-caption-motion` + `sound-library-sfx` + `emotional-voice-storytelling`.
+- المهارات: `montage-editing`/`professional-montage-editing` + `captions-artistry` + `trending-caption-motion` + `sound-library-sfx` + `skills/cartoon-sound-layers/` (5 stems: L1 حوار/L2 فولي/L3 SFX كرتوني/L4 أجواء/L5 تلاوة العفاسي على ستيم مستقل) + `emotional-voice-storytelling`.
 - Upscale الكليبات المعتمدة من 360p للنهائي؛ ترتيب على إيقاع الحوار، قطع على الحركة/الكلمة، مزامنة ±80ms.
 - **هوك أول 3 ثوانٍ** محقق: Frame 0 = وعد الثمبنيل، موضوع+رهان+سؤال صامتًا.
 - **كابشنز Clean pill** من مزامنة **Whisper** كلمة-بكلمة: مجموعات 1–3 كلمات، تأكيد واحد، RTL كلمات فقط، anti-tofu (فحص جليف + بروف فريم مكبر)، داخل مناطق الأمان (نهاية الكابشن ≤ y1240 في 1080×1920).
 - **مؤشر تقدم** + عدّادات حيث تخدم القصة؛ طبقات صوت منفصلة (حوار/فولي/SFX/أجواء) + Ledger تراخيص؛ **موسيقى بأمر المالك فقط**.
-- **قانون التلاوة (مالك 2026-12-21): أول ما القرآن يتقرأ الصورة والصوت يقفوا** — تجميد/هدوء بصري وصمت حول التلاوة، لا حوار ولا فولي ولا موسيقى ولا مؤشر متحرك تحتها، بطاقة آية موثقة برقم معزول `(السورة: الرقم)` وبروف فريم مكبر قبل الرندر. أي مزاحمة أثناء التلاوة = FAIL QC-7 وإعادة مونتاج الموضع.
+- **قانون التلاوة (مالك 2026-12-21): أول ما القرآن يتقرأ الصورة والصوت يقفوا** — تجميد/هدوء بصري وصمت حول التلاوة، لا حوار ولا فولي ولا موسيقى ولا مؤشر متحرك تحتها، بطاقة آية موثقة برقم معزول `(السورة: الرقم)` وبروف فريم مكبر قبل الرندر. أي مزاحمة أثناء التلاوة = FAIL QC-7 وإعادة مونتاج الموضع. التركيب بـ`skills/cartoon-sound-layers/` §L5: التلاوة ستيم WAV مستقل يُركَّب في المونتاج (`adelay` فقط، بلا stretch/EQ/ريفيرب)، الحوار/الفولي/SFX صامتون أثناء الآية +0.4s حارس، الأجواء مخفّضة ‎-14dB مقاسة، نص الآية صفحات متزامنة مع بدايات الكلمات (2.5–6s/صفحة، آخر صفحة +0.8s)، فيدز على باقي الستيمز فقط، تسليم stems WAV 48k/24-bit كاملة الطول + STEM_QC + null test، ماستر ‎-14 LUFS/TP ‎-1.5dBTP بقياس على الملف المُصدَّر، وسجل تراخيص يشمل حالة حقوق التلاوة. الوصفة: `skills/cartoon-sound-layers/references/montage-mounting-ffmpeg.md`.
 - **بوابة QC-7:** قياس على الملف المُصدَّر: **‎-14 LUFS ±1، ذروة ≤ ‎-1.5 dBTP**؛ مشاهدة كاملة صامتًا وبسماع؛ موبايل 390px + ديسكتوب؛ كونتاكت شيت لكل المشاهد.
 
 ## المرحلة 8 — الثمبنيل والباكدجينج النهائي
@@ -108,7 +108,7 @@
 | 3 | `arabic-tashkeel-prompts`، `story-excitement` (audit)، `character-beauty-law`، `natural-colour-palettes` | `arabic-ai-voice-pronunciation`، `egyptian-golden-announcer-voice`، `emotional-voice-storytelling` |
 | 4 | `hollywood-camera-4cam` (§11 زوايا)، `character-beauty-law`، `natural-colour-palettes` | `hollywood-camera-movement`، `palette-and-costume-casting`، `fine-arts-character-drawing`، `first-time-right-art` |
 | 5–6 | `continuity-transition` (§14)، `anti-robotic-natural-motion` | `flow-film-production`، `flow-automation-guardrails` |
-| 7 | — | `captions-artistry`، `trending-caption-motion`، `montage-editing`، `sound-library-sfx` |
+| 7 | `cartoon-sound-layers` | `captions-artistry`، `trending-caption-motion`، `montage-editing`، `sound-library-sfx` |
 | 8–10 | — | `viral-thumbnails`، virality analyzer (تقرير فقط)، `PRE_PUBLISH_CHECKLIST.md` |
 
 ## دمج 2026-12-21 — تخطيط الحزمة المرقّمة (10 مراحل) داخل الـ12 مرحلة القانونية

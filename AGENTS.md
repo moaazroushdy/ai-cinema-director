@@ -49,6 +49,8 @@ For every shot return:
 - Merged, no duplicates: camera angle variety in `skills/hollywood-camera-4cam/` §11; tashkeel/dialect/verse wiring in `skills/arabic-tashkeel-prompts/` §13; beauty/palette/motion/angle locks in `skills/continuity-transition/` §14.
 - Egyptian dialect dialogue, each character own distinct voice, no narrator/music unless owner orders. Every choice/fix is a best-change-council decision (context packet first); run to the end.
 
+- Sound stems (Stage 7/G3): `skills/cartoon-sound-layers/` — L1 dialogue / L2 foley / L3 cartoon SFX / L4 ambience / L5 Qur'an recitation (Alafasy) own stem mounted in montage (dialogue muted in verse, ambience -14 dB measured, paginated text synced, WAV stems + per-stem QC, ffmpeg recipe in references); music L6 owner-order only.
+
 ## files.zip skills routing (2026-12-21, owner-approved after security alert)
 - Entry: `skills/ai-cinema-director/` — master skill; 12-stage PIPELINE + council/context-packet law remain canonical above it.
 - `skills/arabic-dialogue/` (Stage 3/G0, `tashkeel_check.py` + `pronunciation.md` ledger) · `skills/camera-coverage/` (Stage 4) · `skills/flow-continuity/` (Stages 5–6, `tail_frames.py`) · `skills/prompt-qc/` (G0–G2, 0/1/2 scoring, one-change fix).
