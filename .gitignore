@@ -8,3 +8,4 @@ __pycache__/
 .env
 continuity_frames/
 bridge_assets/
+*cookies*

@@ -85,4 +85,11 @@
 - `skills/viral/` — **138 مهارة** من viral-video-system بأسمائها + `emotions/` (14 ملف مشاعر).
 - `skills/viral-core/` — 11 مهارة أساسية منسوخة (hook-taxonomy-mandatory، viral-thumbnails، legendary-viral-shorts، full-cartoon-film-rehook-system، captions-artistry، retention-by-action، retention-satisfaction-signals، viral-mechanism-router، viral-probability-gate، incomplete-list-open-loop، virality-analyzer-pipeline)؛ و`keyword-outlier-recommendations` + `trending-caption-motion` نسختهما القانونية الواحدة في `skills/viral/` (مكررتان حرفيًا فلم تُنسخا مرتين).
 - قوالب فايرل: `templates/GEMINI_HOLLYWOOD_VIRAL_V3.md` + `templates/VIDEO_BRIEF.md`.
-- **المجاميع الكلية الآن:** 169 مهارة (14 سينمائية + 5 منقولة من studio-stick-man-wow + 138 فايرل + 11 أساسية + best-change-council) + 14 مشاعر · 4 سكربتات · 6 قوالب · 210 ملفات.
+- **المجاميع الكلية الآن:** 174 مهارة (14 سينمائية + 5 منقولة من studio-stick-man-wow + 5 من files.zip + 138 فايرل + 11 أساسية + best-change-council) + 14 مشاعر · 4 سكربتات ريبو + سكربتان داخل مهارات · 6 قوالب · 221 ملفًا.
+
+## دمج files.zip — 2026-12-21 (بموافقة المالك الصريحة بعد تنبيه أمان التنفيذ)
+- مهارة رئيسية: `skills/ai-cinema-director/` — نقطة دخول؛ البايبلاين الـ12 مرحلة وقانون المجلس/حزمة السياق قانونيان فوقها.
+- مهارات مكملة: `skills/arabic-dialogue/` (+ `pronunciation.md` + `scripts/tashkeel_check.py`)، `skills/flow-continuity/` (+ `scripts/tail_frames.py`)، `skills/camera-coverage/`، `skills/prompt-qc/` — كل واحدة مربوطة بترويسة للعمق/البوابة القانونية.
+- `research/sources.md` (مصادر ورخص بأمانة تغطية) · `profile/my-workflow.md` (قالب طريقة عمل، أسماء مستعارة فقط) · `projects/.gitkeep` (مجلد أفلام: `projects/<film>/` للحزمة والقرارات واللوج).
+- سكربتات المهارات قانونية في مكانها ولا تُنسخ في `scripts/`؛ رفاقها هناك: `qc_prompt.py`/`arabic_text.py` و`extract_last_2s.sh`/`extract_tail_frames.sh`.
+- مكررات مطابقة بالهاش لم تُدمج مرتين (4 زيب مهارات منفردة + نسخة المهارة الرئيسية). مجلد `_.git` الداخلي لم يُرفع نهائيًا. README/.gitignore الـzip دُمجا بلا استبدال (أُضيف `*cookies*` فقط).

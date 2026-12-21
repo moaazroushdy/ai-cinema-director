@@ -5,7 +5,7 @@
 > - Flow بإعدادات المالك المُشاهَدة: Omni، عمودي 9:16 افتراضيًا، 360p = 1 كريدت/ث ثم upscale، كليبات ≤10s.
 > - موسيقى بأمر المالك فقط. سكور محلل الفيرال تقرير فقط حتى المعايرة.
 > - عربي مشوّه = فيتو. ديزني/بيكسار ناضج راقٍ — مش كرتون أطفال أهبل.
-> - المهارات: 3 عميقة + 7 مرقّمة بوابات سريعة + 4 من zip مكملة + 5 منقولة من studio-stick-man-wow 2026-12-21 (story-excitement، story-idea-generation، character-beauty-law، natural-colour-palettes، anti-robotic-natural-motion) + طبقة فايرل + best-change-council (انظر README)؛ السكربتات في `scripts/`.
+> - المهارات: 3 عميقة + 7 مرقّمة بوابات سريعة + 4 من zip مكملة + 5 منقولة من studio-stick-man-wow 2026-12-21 (story-excitement، story-idea-generation، character-beauty-law، natural-colour-palettes، anti-robotic-natural-motion) + 5 من files.zip 2026-12-21 (ai-cinema-director رئيسية، arabic-dialogue، flow-continuity، camera-coverage، prompt-qc) + طبقة فايرل + best-change-council (انظر README)؛ السكربتات في `scripts/` وداخل مهاراتها.
 
 # Agent operating contract
 
@@ -48,3 +48,8 @@ For every shot return:
 - Motion (Stages 4–6): `skills/anti-robotic-natural-motion/` — applies to Flow characters via prompt motion language; robotic clip = regenerate that clip.
 - Merged, no duplicates: camera angle variety in `skills/hollywood-camera-4cam/` §11; tashkeel/dialect/verse wiring in `skills/arabic-tashkeel-prompts/` §13; beauty/palette/motion/angle locks in `skills/continuity-transition/` §14.
 - Egyptian dialect dialogue, each character own distinct voice, no narrator/music unless owner orders. Every choice/fix is a best-change-council decision (context packet first); run to the end.
+
+## files.zip skills routing (2026-12-21, owner-approved after security alert)
+- Entry: `skills/ai-cinema-director/` — master skill; 12-stage PIPELINE + council/context-packet law remain canonical above it.
+- `skills/arabic-dialogue/` (Stage 3/G0, `tashkeel_check.py` + `pronunciation.md` ledger) · `skills/camera-coverage/` (Stage 4) · `skills/flow-continuity/` (Stages 5–6, `tail_frames.py`) · `skills/prompt-qc/` (G0–G2, 0/1/2 scoring, one-change fix).
+- `profile/my-workflow.md` filled from Context Packet, aliases only, never stops a run. Per-film record in `projects/<film>/`.
