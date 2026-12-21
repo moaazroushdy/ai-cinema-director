@@ -41,3 +41,13 @@ Return:
 
 ## TTS prompt suffix
 "Speak the Arabic exactly as written, preserving the specified shadda and sukun. Do not translate, paraphrase, or replace dialect vocabulary. Respect punctuation and pauses. Pronounce each phrase naturally in [DIALECT], with clear consonant gemination wherever shadda appears."
+
+## Owner law 2026-12-21 (Egyptian rules + verses + recitation)
+Canonical detail: `../arabic-tashkeel-prompts/references/egyptian-tashkeel-rules.md`.
+Spoken prompt version vs clean screen/caption version are separate.
+Imperfect ba: fatha for أنا (`بَتْعَبْ`), kasra for إنت/هي
+(`بِتِكْتِبْ`), damma forbidden; future ta sukun (`هَتْقِبِلْ` /
+`هِتْإِبِل`); ة spoken as هْ in Egyptian (`جُوَّهْ`); verse number
+isolated outside ﴿ ﴾ `(النجم: ٣٩)`; recitation = frozen/quiet
+picture and silence around it, no dialogue under it. Run
+`scripts/tashkeel_lint.py` before generation.
