@@ -59,3 +59,12 @@
 
 ## مصدر الحزمة المدمجة (Provenance)
 الحزمة المرقّمة 01–07 والسكربتان وصلا كنص ملصوق من جلسة خارجية صرّحت بأمانة أنها: لم يكن لديها أداة Terminal أو صلاحية GitHub API في تلك الجلسة لرفع الريبو بنفسها (لذلك جهّزت الملفات وأوامر `git`/`gh`)، وأن بحثها استند فعليًا عبر البحث في الويب إلى ريبوز المالك العامة الظاهرة (`ads-legendary`، `shorts-studio`، `studio-stick-man-wow`، `awesome-claude-code-skills-daily`) وأبرز الريبوز وأدلة الإخراج الموثقة والمفهرسة لـ Google Flow / Veo 3.1 وSeedance وWan وقواعد التشكيل العربي، وأن ما لم يكن مفهرسًا بالكامل للبحث (فيديوهات لا تُعرض نصوصها، أكواد داخلية غير مفهرسة) لم تدّعِ قراءته. لا تُضخَّم هذه التغطية هنا عن ذلك.
+
+## دمج zip المالك — 2026-12-21 (13 ملفًا)
+- `AGENTS.md` (جذر الريبو): عقد تشغيل الوكيل مدموجًا بقانون المالك أعلاه.
+- مهارات مكملة من zip: `skills/cinematic-qc/` (← 06 + QC_GATES)، `skills/camera-director/` (← hollywood-camera-4cam + 03)، `skills/continuity-director/` (← continuity-transition + 04)، `skills/arabic-pronunciation/` (← arabic-tashkeel-prompts + 02).
+- قوالب: `templates/qc-report.md`، `templates/shot-prompt-template.md`، `templates/project-brief.yaml` (بجانب `PROMPT_TEMPLATES.md`).
+- سكربتات إضافية: `scripts/extract_tail_frames.sh` (كونتاكت شيت فريمات الذيل، رفيق `extract_last_2s.sh`)، `scripts/arabic_text.py` (تطبيع/فحص تشكيل لا يخترع تشكيلًا، رفيق `qc_prompt.py`).
+- بحث: [`research/RESEARCH_STATUS.md`](research/RESEARCH_STATUS.md) — حالة تغطية محفوظة بأمانتها (قائمة 30 ريبو + watchlist الـ50 غير مكتملة، مصدران موثقان فقط)؛ البحث الأعمق في [RESEARCH.md](RESEARCH.md).
+- `.gitignore` مدمج. محتوى README الـzip (mission/principles/quick use) مدموج في الأقسام أعلاه؛ سطر حالته «GitHub publishing pending» تجاوزه الواقع (الريبو منشور) فلم يُنقل كحالة.
+- **المجاميع بعد الدمج:** 14 مهارة (3 عميقة + 7 مرقّمة + 4 مكملة) · 4 سكربتات · 4 قوالب.

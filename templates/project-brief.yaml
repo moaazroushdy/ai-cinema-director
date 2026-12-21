@@ -1,0 +1,27 @@
+# دمج zip 2026-12-21: بريف مشروع (مرحلة 0 في PIPELINE.md). قانون المالك: 9:16 افتراضي، موسيقى بأمره فقط.
+project:
+  title: ""
+  language: "ar-EG"
+  target_platform: "YouTube Shorts"
+  aspect_ratio: "9:16"
+  target_duration_seconds: 30
+  visual_style: ""
+  generators:
+    primary: "Google Flow"
+    alternatives: ["Seedance"]
+  references:
+    character_images: []
+    location_images: []
+    motion_videos: []
+    audio: []
+  continuity:
+    preserve_identity: true
+    preserve_wardrobe: true
+    preserve_screen_direction: true
+    extract_tail_frames: true
+    tail_seconds: 2
+  arabic:
+    dialect: "Egyptian"
+    add_tashkeel: "contextual"
+    verify_shadda_sukun: true
+    captions_fully_vowelled: false

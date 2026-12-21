@@ -127,3 +127,6 @@
 3. **Multi-Frame Motion Reference:** فيديو/فريمات آخر ثانيتين كمرجع حركة (Seedance/Wan VACE — تحقق على الشاشة قبل الكريدت).
 4. **Hollywood Motivated Cut:** قطع لكاميرا B/C بزاوية ≥30° وحجم لقطة مختلف لحظة فتح الباب/الالتفاف.
 وفي المونتاج دائمًا: **Frame-3 trim** — قص أول 2–3 فريمات تداخل من الكليب التالي أو القطع على حركة مشتركة.
+
+### توصيل ملفات zip المالك (2026-12-21)
+`templates/project-brief.yaml` ← مرحلة 0 · `templates/shot-prompt-template.md` ← مرحلة 4 · `scripts/arabic_text.py` + `arabic-pronunciation` ← مرحلة 3/G0 · `camera-director` ← مرحلة 4 · `continuity-director` + `scripts/extract_tail_frames.sh` ← مرحلتا 5–6 · `cinematic-qc` + `templates/qc-report.md` ← بوابات G0–G2. عقد الوكيل: [`AGENTS.md`](AGENTS.md).

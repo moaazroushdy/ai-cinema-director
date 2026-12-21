@@ -78,9 +78,11 @@
       بطبيعتها (A/D).
 
 - [ ] **بوابة سريعة مرقّمة (دمج 2026-12-21):** كل برومبت مرّ على
-      `skills/06-prompt-and-asset-qc` (P1–P6) وعلى `scripts/qc_prompt.py`
+      `skills/06-prompt-and-asset-qc` (P1–P6) وعلى `scripts/qc_prompt.py` (+ `scripts/arabic_text.py` لتطبيع/فحص التشكيل)
       كفحص آلي قبل التوليد (لاتيني/أرقام في حوار عربي، سكون/شدة، ≤18 كلمة،
       أقسام CAMERA/START FRAME/NEGATIVE) — خروج غير صفري = إصلاح قبل الكريدت.
+
+- تقرير كل شوت يُسجَّل بقالب `templates/qc-report.md` ومهارة `skills/cinematic-qc` (PASS/WARN/FAIL بأدلة).
 
 **FAIL G0 = لا توليد.** الإصلاح في الورق أرخص دائمًا من إعادة التوليد.
 
