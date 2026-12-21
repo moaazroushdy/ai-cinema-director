@@ -33,7 +33,7 @@
 
 - سكريبت بيتات But/Therefore، حوار مصري كما يُنطق، كل سطر له بيت بصري وكل بيت له سطر، إعادة هوك (rehook) كل 7–10s للشورتس.
 - ملف **CHARACTERS** + **Character Sheet** لكل شخصية: صور مرجع، prompt block ثابت حرفيًا، لبس/ألوان مقفلة، صوت مميز لكل شخصية — مرجع التوحيد عبر أكونتات Flow (`METHOD_OWNER.md` §2).
-- تشكيل انتقائي للحوار + ترانسليتريشن للكلمات الخطرة: مهارة الريبو `skills/arabic-tashkeel-prompts` + `arabic-ai-voice-pronunciation`.
+- تشكيل الحوار قانون مالك 2026-12-21: كل سطر عربي منطوق يُراجَع كاملًا على `skills/arabic-tashkeel-prompts/references/egyptian-tashkeel-rules.md` (نسخة منطوقة كما تُسمع + نسخة شاشة نظيفة؛ بادئات ب/هـ/م: `بَتْعَبْ`/`بِتِكْتِبْ`/`هَتْقِبِلْ` أو `هِتْإِبِل`؛ قاف→همزة بشروطها؛ ة→هاء وقفًا `جُوَّهْ`؛ كلمات خطرة مشكولة كاملة) + `arabic-ai-voice-pronunciation`. فحص آلي إلزامي قبل التوليد: `python3 scripts/tashkeel_lint.py <ملف البرومبتات>` — خروج غير صفري = إصلاح قبل أي كريدت. آيات الشاشة: نص موثق حرفيًا ورقم معزول خارج ﴿ ﴾ `(النجم: ٣٩)` لا ملتصق بآخر حرف. بيت التلاوة يُخطَّط هنا بزمنه المستقل (لا حوار فوقه).
 - تدقيق تشويق مؤرّخ (excitement audit) من `skills/story-excitement/` على خريطة البيتات: مناطق ميتة/ريهوك متأخر = إعادة كتابة برافعة واحدة عبر المجلس ثم الاستمرار. فيتوات الاحترام: لا تصوير أنبياء افتراضيًا، آيات موثقة حرفيًا + عزو فقط، لا راوٍ/موسيقى إلا بأمر المالك — كل شخصية بصوتها المميز.
 - أقفال بصرية تُعلن هنا: جمال الشخصية `skills/character-beauty-law/` (صفات/شعر/لبس/دقن معلنة) + عائلة باليت وهيكسات `skills/natural-colour-palettes/` (60/30/10) داخل CHARACTERS/البصري بايبل.
 - **بوابة QC-3:** قراءة بصوت عالٍ بلا تعثر + تدقيق تشويق ناجح؛ فيتو: فصحى/خليجي بدل مصري، أو شخصية بلا شيت/صوت، أو قصة مملة (boring = FAIL).
@@ -71,6 +71,7 @@
 - **هوك أول 3 ثوانٍ** محقق: Frame 0 = وعد الثمبنيل، موضوع+رهان+سؤال صامتًا.
 - **كابشنز Clean pill** من مزامنة **Whisper** كلمة-بكلمة: مجموعات 1–3 كلمات، تأكيد واحد، RTL كلمات فقط، anti-tofu (فحص جليف + بروف فريم مكبر)، داخل مناطق الأمان (نهاية الكابشن ≤ y1240 في 1080×1920).
 - **مؤشر تقدم** + عدّادات حيث تخدم القصة؛ طبقات صوت منفصلة (حوار/فولي/SFX/أجواء) + Ledger تراخيص؛ **موسيقى بأمر المالك فقط**.
+- **قانون التلاوة (مالك 2026-12-21): أول ما القرآن يتقرأ الصورة والصوت يقفوا** — تجميد/هدوء بصري وصمت حول التلاوة، لا حوار ولا فولي ولا موسيقى ولا مؤشر متحرك تحتها، بطاقة آية موثقة برقم معزول `(السورة: الرقم)` وبروف فريم مكبر قبل الرندر. أي مزاحمة أثناء التلاوة = FAIL QC-7 وإعادة مونتاج الموضع.
 - **بوابة QC-7:** قياس على الملف المُصدَّر: **‎-14 LUFS ±1، ذروة ≤ ‎-1.5 dBTP**؛ مشاهدة كاملة صامتًا وبسماع؛ موبايل 390px + ديسكتوب؛ كونتاكت شيت لكل المشاهد.
 
 ## المرحلة 8 — الثمبنيل والباكدجينج النهائي
@@ -159,18 +160,3 @@
 
 ### توصيل files.zip (2026-12-21، موافقة مالك بعد تنبيه أمان)
 `skills/ai-cinema-director/` نقطة دخول رئيسية فوق المراحل الـ12 (المجلس/حزمة السياق قانونيان) · `arabic-dialogue` + `tashkeel_check.py` ← مرحلة 3/G0 · `camera-coverage` ← مرحلة 4 · `flow-continuity` + `tail_frames.py` ← مرحلتا 5–6 · `prompt-qc` (بوابات 0/1/2) ← G0–G2 داخل QC_GATES · `profile/my-workflow.md` يُملأ من حزمة سياق مرحلة 0 · سجل كل فيلم في `projects/<film>/` (CONTEXT_PACKET + DECISIONS + log).
-
-<!-- text-placement-reel-2026-12-21 -->
-## Text Placement — أماكن الكتابة (owner order 2026-12-21, reel عبدالرحمن خالد)
-Mandatory at plan + QC via `skills/platform-text-safe-zones/SKILL.md` (all video repos EXCEPT explainer;
-reel gave positions qualitatively, pixels = measured MASTER 1080x1920):
-- TEXT HOOK at TOP: pill/banner x140-760, y300-420; 2-line hook may extend
-  to y560 only if pill zone insufficient — declare which; never below eye line.
-- EYE-LINE LOCK: eyes y≈640 (band y600-700, face y560-900), eye y within
-  ±20px across cuts AND zoom/punch-in; zoom scales around the eye line.
-- CAPTIONS lower-middle: x140-760, y990-1240, word-by-word synced.
-- GREEN SAFE ZONE: MASTER x120-888, y288-1248 (below y840 x120-780).
-- RED ERROR ZONE = HARD VETO / QC hard fail: top y<288, bottom y1248-1920,
-  right rail x780-1080 below y840 — no text, no eyes/face-critical, no
-  product-critical content there under any circumstances.
-Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
