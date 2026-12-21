@@ -34,9 +34,24 @@ RULES = [
      "وِرَاكْ waw must be fatha: وَرَاكْ (§6)"),
     (re.compile(r"(?<![ء-يٮ-ۓ])خ" + DAMMA + r"ط[" + KASRA + FATHA + r"]?" + SHADDA),
      "خُطِّ… kha of خطتي is kasra: خِطِّتِي (خُطْوَة is the damma word) (§7)"),
-    # ة carrying a vowel in Egyptian dialogue reads as ta (owner: جوة)
-    (re.compile(r"ة[" + FATHA + DAMMA + KASRA + "]"),
-     "ة with vowel reads as ta in Egyptian dialogue — spoken form is هْ: جُوَّهْ الْوَرْشَهْ (§4)"),
+    # ة carrying a vowel in Egyptian dialogue reads as ta (owner: جوة);
+    # exception: fixed fusha/religious phrases pronounced with ta (قُوَّةَ إِلَّا)
+    (re.compile(r"(?<!قُوَّ)ة[" + FATHA + DAMMA + KASRA + "]"),
+     "ة with vowel reads as ta in Egyptian dialogue — spoken form هْ/ا: جُوَّا الْوَرْشَهْ (§4/§12)"),
+    (re.compile(r"(?:ة[" + FATHA + DAMMA + KASRA + SHADDA + r"]|جُوَّة|بَرَّة)\s+ال"),
+     "ة before ال reads as ta — spoken form هْ/ا: جُوَّا الْوَرْشَهْ (§12)"),
+    # Colloquial qaf must be written hamza in spoken version (§12, owner merge)
+    (re.compile(r"ه" + FATHA + r"ت" + SUKUN + r"ق|ب" + FATHA + r"ق" + FATHA + r"ال|ا" + r"[ِْ]?ت" + SUKUN + r"ق" + FATHA + r"ف|أ" + FATHA + r"ق" + "ُ" + r"ول|أ" + FATHA + r"ق" + SUKUN + r"د" + FATHA + r"ر|ب" + FATHA + r"ت" + SUKUN + r"ق" + FATHA + r"د" + KASRA + SHADDA),
+     "colloquial qaf in spoken version — write hamza: هَتْإِبِلْ/بَئَالِي/اِتْأَفَلْ/أَئُولْ/أَئْدَرْ/بَتْئَدَّمْ (§12); qaf only religious/fusha/ambiguous"),
+    # Waw conjunction never sukun
+    (re.compile(r"(?<![ء-يٮ-ۓَُِّْ])و" + SUKUN),
+     "وْ sukun on conjunction waw chokes delivery — write وَ: وَمَرَّهْ، وَقَلْبَكْ (§12)"),
+    # Word-initial sukun (standalone), except hamzat wasl written اِ
+    (re.compile(r"(?<![ء-يٮ-ۓَُِّْ])[بت]" + SUKUN + r"[ء-ي]"),
+     "word starts with sukun — kasra first: تِكُونْ، بِكِتِيرْ (§12)"),
+    # First-person ba without أنا anchor (known trap word)
+    (re.compile(r"(?<!أَنَا )ب" + FATHA + r"ت" + SUKUN + r"ع" + FATHA + r"ب"),
+     "بَتْعَبْ without أَنَا anchor may read بِتْعَبْ — write أَنَا بَتْعَبْ (§12)"),
     # Verse number glued to Arabic letter / inside ﴿ ﴾
     (re.compile(r"[ء-يٮ-ۓ][0-9٠-٩]|[0-9٠-٩][ء-يٮ-ۓ]"),
      "digit glued to Arabic letter — verse number must be isolated: ﴿…﴾ (النجم: ٣٩) (§8.2)"),
@@ -48,8 +63,8 @@ RULES = [
     # مش / بس bare (no sukun) in a vocalized line
     (re.compile(r"(?<![ء-يٮ-ۓ])مش(?![ء-يٮ-ۓْ])"),
      "مش bare — vocalize مِشْ (§2.3)"),
-    (re.compile(r"(?<![ء-يٮ-ۓ])بس(?![ء-يٮ-ۓّ])"),
-     "بس bare — vocalize بَسّْ (§5)"),
+    (re.compile(r"(?<![ء-يٮ-ۓ])بس(?![ء-يٮ-ۓَّْ])"),
+     "بس bare — vocalize بَسْ (§5/§12: no shadda)"),
 ]
 
 SELF_TEST_BAD = [
@@ -61,17 +76,24 @@ SELF_TEST_BAD = [
     "كُلّْ تَعَبَكْ جُوَّةَ الْوَرْشَةِ",
     "﴿وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ٣٩﴾",
     "اِسْتَنَّى...",
+    "مِشْ هَتْقِبِلْ يَا سَلْمَى",
+    "بَئَالِي شُهُورْ بَتْعَبْ",
+    "وْقَلْبَكْ بِيِكْبَرْ",
+    "أَخَافْ تْكُونْ رَابِطْ تَوَكُّلَكْ",
+    "كُلّْ تَعَبَكْ جُوَّة الْوَرْشَهْ",
 ]
 SELF_TEST_GOOD = [
-    "مِشْ هِتْإِبِل يَا سَلْمَى",
-    "مِشْ هَتْقِبِلْ يَا سَلْمَى",
     "بِتِكْتِبْ بُكْرَهْ لِيهْ؟",
-    "بَقَالِي شُهُورْ بَتْعَبْ",
     "بُصّْ وَرَاكْ يَا طَارِقْ",
     "مَا كَانْشْ فِي خِطِّتِي",
-    "كُلّْ تَعَبَكْ جُوَّهْ الْوَرْشَهْ",
+    "كُلّْ تَعَبَكْ جُوَّا الْوَرْشَهْ",
     "﴿وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ﴾ (النجم: ٣٩)",
-    "بَسّْ اِبْدَأ النَّهَارْدَهْ بِخَطْوَهْ صُغَيَّرَهْ",
+    "بَسْ اِبْدَأ النَّهَارْدَهْ بِخَطْوَهْ صُغَيَّرَهْ",
+    "مِشْ هَتْإِبِلْ يَا سَلْمَى، أَنَا مِتْأَكِّدْ!",
+    "بَئَالِي شُهُورْ أَنَا بَتْعَبْ، وَمَفِيشْ وَلَا نَتِيجَهْ بَانِتْ!",
+    "أَنَا بَتْئَدَّمْ بِاللِّي أَئْدَرْ عَلِيهْ، وَلَا قُوَّةَ إِلَّا بِاللَّه!",
+    "كُلّْ تَعَبَكْ جُوَّا الْوَرْشَهْ كَانْ بِيِجَهِّزَكْ لِلْيَوْمْ دَهْ.",
+    "خَطْوِتَكْ فِي إِيدَكْ، وَالنَّتِيجَهْ عَلَى رَبِّنَا.",
 ]
 
 
@@ -80,8 +102,12 @@ def lint_text(text: str) -> list[str]:
     for lineno, line in enumerate(text.splitlines(), 1):
         if not ARABIC.search(line):
             continue
+        # Quoted dialogue is the spoken version; unquoted caption/prose on
+        # the same line is screen spelling and must not be linted as speech.
+        quoted = [q for q in re.findall(r'"([^"]+)"', line) if ARABIC.search(q)]
+        targets = quoted if quoted else [line]
         for pattern, message in RULES:
-            if pattern.search(line):
+            if any(pattern.search(t) for t in targets):
                 findings.append(f"line {lineno}: {message} :: {line.strip()}")
     return findings
 
