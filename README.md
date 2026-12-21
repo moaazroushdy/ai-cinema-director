@@ -68,3 +68,10 @@
 - بحث: [`research/RESEARCH_STATUS.md`](research/RESEARCH_STATUS.md) — حالة تغطية محفوظة بأمانتها (قائمة 30 ريبو + watchlist الـ50 غير مكتملة، مصدران موثقان فقط)؛ البحث الأعمق في [RESEARCH.md](RESEARCH.md).
 - `.gitignore` مدمج. محتوى README الـzip (mission/principles/quick use) مدموج في الأقسام أعلاه؛ سطر حالته «GitHub publishing pending» تجاوزه الواقع (الريبو منشور) فلم يُنقل كحالة.
 - **المجاميع بعد الدمج:** 14 مهارة (3 عميقة + 7 مرقّمة + 4 مكملة) · 4 سكربتات · 4 قوالب.
+
+## طبقة الفايرل لليوتيوب — 2026-12-21
+[**VIRAL.md**](VIRAL.md) هي طبقة التشغيل: Stage 0 قبل السكريبت، هوك معلن (36 نوعًا)، سلم ريهوك (شورتس 7–10s/طويل 30–45s)، احتفاظ، باكدجينج قبل الرندر، كابشنز، analyzer BEFORE/AFTER **تقرير فقط**، و[`PRE_PUBLISH_CHECKLIST.md`](PRE_PUBLISH_CHECKLIST.md) قبل الرفع — مربوطة في مراحل PIPELINE 1،2،3،7،8،9،11.
+- `skills/viral/` — **138 مهارة** من viral-video-system بأسمائها + `emotions/` (14 ملف مشاعر).
+- `skills/viral-core/` — 11 مهارة أساسية منسوخة (hook-taxonomy-mandatory، viral-thumbnails، legendary-viral-shorts، full-cartoon-film-rehook-system، captions-artistry، retention-by-action، retention-satisfaction-signals، viral-mechanism-router، viral-probability-gate، incomplete-list-open-loop، virality-analyzer-pipeline)؛ و`keyword-outlier-recommendations` + `trending-caption-motion` نسختهما القانونية الواحدة في `skills/viral/` (مكررتان حرفيًا فلم تُنسخا مرتين).
+- قوالب فايرل: `templates/GEMINI_HOLLYWOOD_VIRAL_V3.md` + `templates/VIDEO_BRIEF.md`.
+- **المجاميع الكلية الآن:** 163 مهارة (14 سينمائية + 138 فايرل + 11 أساسية) + 14 مشاعر · 4 سكربتات · 6 قوالب.

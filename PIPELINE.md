@@ -130,3 +130,13 @@
 
 ### توصيل ملفات zip المالك (2026-12-21)
 `templates/project-brief.yaml` ← مرحلة 0 · `templates/shot-prompt-template.md` ← مرحلة 4 · `scripts/arabic_text.py` + `arabic-pronunciation` ← مرحلة 3/G0 · `camera-director` ← مرحلة 4 · `continuity-director` + `scripts/extract_tail_frames.sh` ← مرحلتا 5–6 · `cinematic-qc` + `templates/qc-report.md` ← بوابات G0–G2. عقد الوكيل: [`AGENTS.md`](AGENTS.md).
+
+### توصيل طبقة الفايرل (2026-12-21) — انظر [`VIRAL.md`](VIRAL.md)
+- **مرحلة 1:** Stage 0 front gate كاملة (VIRAL §1): seed viewer + `skills/viral/keyword-outlier-recommendations` + `viral-core/viral-mechanism-router` + محفزات مشاركة/حفظ/تعليق مسماة — قبل أي سكريبت.
+- **مرحلة 2:** هوك معلن بـ`viral-core/hook-taxonomy-mandatory` (36 نوعًا) + بطولة 8 هوكات + باكدجينج قبل الرندر + analyzer **BEFORE** (تقرير فقط).
+- **مرحلة 3:** سلم **ريهوك** (شورتس 7–10s / طويل 30–45s؛ `skills/viral/040-hook-rehook` + `viral-core/full-cartoon-film-rehook-system`) مكتوب في السكريبت، But/Therefore، حلقات 25/50/75%.
+- **مرحلة 7:** فحص ريهوك واحتفاظ على المونتاج (تغيير بصري ~2s، حالة 5–7s) + كابشنز `viral-core/captions-artistry`/`skills/viral/trending-caption-motion`.
+- **مرحلة 8:** ثمبنيل `viral-core/viral-thumbnails` (168px/رمادي/120px، وعد واحد صفر تكرار).
+- **مرحلة 9:** analyzer **AFTER** تقرير فقط + [`PRE_PUBLISH_CHECKLIST.md`](PRE_PUBLISH_CHECKLIST.md) إلزامية بندًا بندًا.
+- **مرحلة 11:** قياس 24/48 (stayed/VVSA، APV، symptom-cause-fix، متغير واحد keep/kill).
+الفهرس الكامل للـ138 مهارة فايرل مجمعة بالمرحلة في VIRAL.md.
