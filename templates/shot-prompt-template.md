@@ -23,3 +23,10 @@
 
 ## Handoff to next shot
 {{NEXT_SHOT_HANDOFF}}
+
+**Arabic dialogue review (owner law 2026-12-21):** spoken version checked
+against `skills/arabic-tashkeel-prompts/references/egyptian-tashkeel-rules.md`
+(prefixes ب/هـ/م, qaf/hamza decision, ة→هْ at pause, dangerous words fully
+vocalized, no ellipsis) + `python3 scripts/tashkeel_lint.py` exit 0 before
+generation. Screen/caption text is a separate clean version; verse number
+isolated `(النجم: ٣٩)`; recitation in edit = frozen picture + silence.
