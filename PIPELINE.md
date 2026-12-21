@@ -159,3 +159,18 @@
 
 ### توصيل files.zip (2026-12-21، موافقة مالك بعد تنبيه أمان)
 `skills/ai-cinema-director/` نقطة دخول رئيسية فوق المراحل الـ12 (المجلس/حزمة السياق قانونيان) · `arabic-dialogue` + `tashkeel_check.py` ← مرحلة 3/G0 · `camera-coverage` ← مرحلة 4 · `flow-continuity` + `tail_frames.py` ← مرحلتا 5–6 · `prompt-qc` (بوابات 0/1/2) ← G0–G2 داخل QC_GATES · `profile/my-workflow.md` يُملأ من حزمة سياق مرحلة 0 · سجل كل فيلم في `projects/<film>/` (CONTEXT_PACKET + DECISIONS + log).
+
+<!-- text-placement-reel-2026-12-21 -->
+## Text Placement — أماكن الكتابة (owner order 2026-12-21, reel عبدالرحمن خالد)
+Mandatory at plan + QC via `skills/platform-text-safe-zones/SKILL.md` (all video repos EXCEPT explainer;
+reel gave positions qualitatively, pixels = measured MASTER 1080x1920):
+- TEXT HOOK at TOP: pill/banner x140-760, y300-420; 2-line hook may extend
+  to y560 only if pill zone insufficient — declare which; never below eye line.
+- EYE-LINE LOCK: eyes y≈640 (band y600-700, face y560-900), eye y within
+  ±20px across cuts AND zoom/punch-in; zoom scales around the eye line.
+- CAPTIONS lower-middle: x140-760, y990-1240, word-by-word synced.
+- GREEN SAFE ZONE: MASTER x120-888, y288-1248 (below y840 x120-780).
+- RED ERROR ZONE = HARD VETO / QC hard fail: top y<288, bottom y1248-1920,
+  right rail x780-1080 below y840 — no text, no eyes/face-critical, no
+  product-critical content there under any circumstances.
+Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
