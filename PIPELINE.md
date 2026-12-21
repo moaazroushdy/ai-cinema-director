@@ -1,8 +1,7 @@
 # PIPELINE — بايبلاين ai-cinema-director من القصة للنشر
 
 > الطريقة الحاكمة: [`METHOD_OWNER.md`](METHOD_OWNER.md). لا مرحلة تبدأ قبل بوابة سابقتها.
-> مهارات هذا الريبو: `skills/arabic-tashkeel-prompts` · `skills/continuity-transition` · `skills/hollywood-camera-4cam`
-> (كانت مجلداتها فارغة وقت تدقيق 2026-12-21 — تحقق من محتواها قبل الاعتماد، واملأها عند أول استعمال).
+> مهارات هذا الريبو: 3 عميقة (`skills/arabic-tashkeel-prompts` · `skills/continuity-transition` · `skills/hollywood-camera-4cam`) + 7 مرقّمة بوابات سريعة (`skills/01-…` إلى `skills/07-…`، دُمجت 2026-12-21) + `scripts/extract_last_2s.sh` و`scripts/qc_prompt.py`.
 > مهارات المالك القائمة: `~/workspace/custom-skills/` + `~/workspace/viral-video-system/` + `~/workspace/virality-analyzer-pipeline/`.
 
 ## المرحلة 0 — استلام القصة والبريف
@@ -99,3 +98,32 @@
 | 5–6 | `continuity-transition` | `flow-film-production`، `flow-automation-guardrails` |
 | 7 | — | `captions-artistry`، `trending-caption-motion`، `montage-editing`، `sound-library-sfx` |
 | 8–10 | — | `viral-thumbnails`، virality analyzer (تقرير فقط)، `PRE_PUBLISH_CHECKLIST.md` |
+
+## دمج 2026-12-21 — تخطيط الحزمة المرقّمة (10 مراحل) داخل الـ12 مرحلة القانونية
+
+البايبلاين أعلاه (12 مرحلة، 0–11) هو القانوني؛ مراحل الحزمة المدمجة العشر لا تحل محله بل تُخطَّط داخله كالتالي:
+
+| مرحلة الحزمة | المرحلة القانونية هنا | المهارة/الأداة التي تشتغل |
+|---|---|---|
+| 1. التحقق من القصة والهدف | 1 (Stage 0) + 2 (هوك/باكدجينج) | `01-viral-story-and-hook` |
+| 2. النص العربي وضبطه (10–18 كلمة/كليب ≤10s) | 3 (سكريبت) | `02-arabic-tashkeel-diacritizer` (بوابة سريعة) + `arabic-tashkeel-prompts` (عمق) |
+| 3. المرجعيات والألوان (Character/Location Sheets) | 3 (CHARACTERS) + 4 (Proof/Start Frame) | `05-character-world-lock-and-accounts` |
+| 4. الكاميرات والانتقالات | 4 (شوت ليست/كاميرا) | `03-hollywood-4cam-and-focus` + `04-seamless-flow-and-multiframe` (عمق: `hollywood-camera-4cam` + `continuity-transition`) |
+| 5. التكييف مع المنصة | 4–5 (قبل/أثناء التوليد) | `07-platform-adapter` — بقانون المالك: Omni، 9:16، 360p=1cr/s ثم upscale، ≤10s؛ ادعاءات Seedance/Wan تُتحقق على شاشة المنصة قبل الكريدت |
+| 6. بوابة فحص ما قبل التوليد | 5 قبل حرق كريدت (G0 في QC_GATES) | `06-prompt-and-asset-qc` + `scripts/qc_prompt.py` (pre-gen gate) |
+| 7. التوليد وإدارة الأكونتات | 5 (توليد Flow) | `05-character-world-lock-and-accounts` (Multi-Account Bridge) + `scripts/extract_last_2s.sh` |
+| 8. فحص الجودة بعد التوليد + Frame 3 Trim | 5 (QC-5 لكل كليب) + 6 (استمرارية) | `06-prompt-and-asset-qc` Post-QC؛ قص أول 2–3 فريمات تداخل عند كل وصلة |
+| 9. المونتاج والصوت (-14 LUFS) | 7 (مونتاج وصوت) | مهارات المالك القائمة؛ موسيقى بأمر المالك فقط |
+| 10. التغليف والـQC النهائي (168px/رمادي) | 8 (ثمبنيل) + 9 (ما قبل النشر) | `01-viral-story-and-hook` (عناوين/Frame 0) + virality AFTER تقرير فقط |
+
+### ليه بيحصل جليتش الالتفاف والانتقال المتقطع؟ (من الحزمة المدمجة)
+1. **تعارض متجه الحركة (`Momentum & Facing Conflict`):** صورة `Last Frame` وحدها لا تحفظ سرعة المشي ولا اتجاه الكاميرا؛ طلب لفّة 180° ودخول باب في الكليب الجديد على نفس الكادر يفرض Morph/Glitch.
+2. **فريمات التداخل عند التمديد (`Overlap Buffer Artifacts`):** الوصل عبر `Extend`/`Last Frame` يولّد غالبًا 2–3 فريمات مكررة/مهزوزة (`Smear Frames`) عند نقطة الالتحام مع انزياح لوني ~1%.
+3. **القطع بنفس الحجم والزاوية (`Same-Scale Cut Seam`):** بقاء المسافة/الزاوية مع تغيير المكان أو وضعية الجسد هو أكثر ما يجعل الانتقال يبدو مقطوعًا.
+
+**العلاج — 4 مسارات عبور (اختر واحدًا لكل وصلة، تفاصيلها في `04-seamless-flow-and-multiframe`):**
+1. **Continuity Vector Match:** نفس الاتجاه عبر الحدود (ممنوع لفّة 180° على الحد) + متجه حركة آخر ثانيتين (`scripts/extract_last_2s.sh`: 4 فريمات t-2.0/1.3/0.6/0.0 + `last_2s_motion.mp4`).
+2. **First + Last Frame Interpolation:** آخر فريم = First Frame + صورة وضعية نهائية = Last Frame، وبرومبت حركة وسطية صافية.
+3. **Multi-Frame Motion Reference:** فيديو/فريمات آخر ثانيتين كمرجع حركة (Seedance/Wan VACE — تحقق على الشاشة قبل الكريدت).
+4. **Hollywood Motivated Cut:** قطع لكاميرا B/C بزاوية ≥30° وحجم لقطة مختلف لحظة فتح الباب/الالتفاف.
+وفي المونتاج دائمًا: **Frame-3 trim** — قص أول 2–3 فريمات تداخل من الكليب التالي أو القطع على حركة مشتركة.
