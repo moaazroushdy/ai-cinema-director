@@ -15,6 +15,13 @@ LATIN_OR_DIGIT = re.compile(r"[A-Za-z0-9]")
 
 def audit_prompt(text: str) -> list[str]:
     issues = []
+    # 0. Owner tashkeel law 2026-12-21: known Egyptian vocalization errors
+    try:
+        sys.path.insert(0, str(Path(__file__).parent))
+        from tashkeel_lint import lint_text
+        issues += [f"[QC-TASHKEEL] {f}" for f in lint_text(text)]
+    except ImportError:
+        issues.append("[QC-TASHKEEL] tashkeel_lint.py missing next to qc_prompt.py")
     # 1. Check required keys
     for key in ["CAMERA", "START FRAME", "NEGATIVE"]:
         if key not in text and key.lower() not in text.lower():
