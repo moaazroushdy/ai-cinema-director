@@ -85,7 +85,7 @@
 - `skills/viral/` — **138 مهارة** من viral-video-system بأسمائها + `emotions/` (14 ملف مشاعر).
 - `skills/viral-core/` — 11 مهارة أساسية منسوخة (hook-taxonomy-mandatory، viral-thumbnails، legendary-viral-shorts، full-cartoon-film-rehook-system، captions-artistry، retention-by-action، retention-satisfaction-signals، viral-mechanism-router، viral-probability-gate، incomplete-list-open-loop، virality-analyzer-pipeline)؛ و`keyword-outlier-recommendations` + `trending-caption-motion` نسختهما القانونية الواحدة في `skills/viral/` (مكررتان حرفيًا فلم تُنسخا مرتين).
 - قوالب فايرل: `templates/GEMINI_HOLLYWOOD_VIRAL_V3.md` + `templates/VIDEO_BRIEF.md`.
-- **المجاميع الكلية الآن:** 174 مهارة (14 سينمائية + 5 منقولة من studio-stick-man-wow + 5 من files.zip + 138 فايرل + 11 أساسية + best-change-council) + 14 مشاعر · 4 سكربتات ريبو + سكربتان داخل مهارات · 6 قوالب · 221 ملفًا.
+- **المجاميع الكلية الآن:** 174 مهارة (14 سينمائية + 5 منقولة من studio-stick-man-wow + 5 من files.zip + 138 فايرل + 11 أساسية + best-change-council) + 14 مشاعر · 4 سكربتات ريبو + سكربتان داخل مهارات · 6 قوالب · 222 ملفًا (منها global-story-sources).
 
 ## دمج files.zip — 2026-12-21 (بموافقة المالك الصريحة بعد تنبيه أمان التنفيذ)
 - مهارة رئيسية: `skills/ai-cinema-director/` — نقطة دخول؛ البايبلاين الـ12 مرحلة وقانون المجلس/حزمة السياق قانونيان فوقها.
