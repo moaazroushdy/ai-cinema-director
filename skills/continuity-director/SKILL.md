@@ -39,3 +39,11 @@ For each scene maintain:
 
 ## Transition rules
 Use motivated transitions: match-on-action, occlusion wipe, foreground pass, whip pan only when direction/speed match, motivated cut, or controlled dissolve for time passage. A transition must specify trigger, direction, duration, and destination composition.
+
+## Cross-reference (2026-12-21 mirror)
+Canonical depth stays `skills/continuity-transition/` (§14 there wires
+the mirrored skills). The continuity packet above now also carries:
+beauty lock (`skills/character-beauty-law/`), palette HEX lock
+(`skills/natural-colour-palettes/`), anti-robotic motion rhythm
+(`skills/anti-robotic-natural-motion/`), and declared camera angle
+A/B/C/D + size/height/side (`skills/hollywood-camera-4cam/` §11).

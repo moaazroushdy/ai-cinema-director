@@ -5,7 +5,7 @@
 > - Flow بإعدادات المالك المُشاهَدة: Omni، عمودي 9:16 افتراضيًا، 360p = 1 كريدت/ث ثم upscale، كليبات ≤10s.
 > - موسيقى بأمر المالك فقط. سكور محلل الفيرال تقرير فقط حتى المعايرة.
 > - عربي مشوّه = فيتو. ديزني/بيكسار ناضج راقٍ — مش كرتون أطفال أهبل.
-> - المهارات: 3 عميقة + 7 مرقّمة بوابات سريعة + 4 من zip مكملة (انظر README)؛ السكربتات في `scripts/`.
+> - المهارات: 3 عميقة + 7 مرقّمة بوابات سريعة + 4 من zip مكملة + 5 منقولة من studio-stick-man-wow 2026-12-21 (story-excitement، story-idea-generation، character-beauty-law، natural-colour-palettes، anti-robotic-natural-motion) + طبقة فايرل + best-change-council (انظر README)؛ السكربتات في `scripts/`.
 
 # Agent operating contract
 
@@ -39,3 +39,12 @@ For every shot return:
 - combine contradictory camera movements.
 - invent legible Arabic lettering in generated footage when typography can be composited in post.
 - claim a clip is seamless without reviewing the join.
+
+## Mirrored skills routing (2026-12-21)
+- Idea/premise (Stages 0–1): `skills/story-idea-generation/` — 100 methods, tournament; owner's finished story is never replaced.
+- Excitement gate (Stages 1–3, recheck 5–7): `skills/story-excitement/` — boring = FAIL; respect vetoes: no prophet depiction by default, verses verified + attributed only, no invented Quran text.
+- Character beauty (Stages 3–5): `skills/character-beauty-law/` — proof-frame rubric avg ≥8, no axis <7, before credits.
+- Colour (Stages 3–4, 6–7): `skills/natural-colour-palettes/` — one natural family, HEX locks in every clip prompt, vivid-but-natural measurement.
+- Motion (Stages 4–6): `skills/anti-robotic-natural-motion/` — applies to Flow characters via prompt motion language; robotic clip = regenerate that clip.
+- Merged, no duplicates: camera angle variety in `skills/hollywood-camera-4cam/` §11; tashkeel/dialect/verse wiring in `skills/arabic-tashkeel-prompts/` §13; beauty/palette/motion/angle locks in `skills/continuity-transition/` §14.
+- Egyptian dialect dialogue, each character own distinct voice, no narrator/music unless owner orders. Every choice/fix is a best-change-council decision (context packet first); run to the end.

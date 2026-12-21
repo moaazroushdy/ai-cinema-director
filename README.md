@@ -26,6 +26,14 @@
 - `skills/continuity-transition/` — آخر فريم + فريمات حركة آخر ثانيتين + جسور مشاهد، علاج جليتش الانتقال
 - `skills/hollywood-camera-4cam/` — تغطية A/B/C/D مترجمة لكليبات Flow، حركات مرقمة، فوكس/عدسات
 
+### مهارات منقولة من studio-stick-man-wow (2026-12-21، أمر المالك)
+- `skills/story-idea-generation/` — 100 طريقة توليد أفكار + تورنمنت Stage 0 (مراحل 0–1؛ قصة المالك الجاهزة لا تُستبدل).
+- `skills/story-excitement/` (+ `references/quranic-devices.md` + `references/true-story-inspiration.md`) — قانون القصة الشيقة وتدقيق مؤرّخ، ممل = FAIL، فيتوات احترام (لا تصوير أنبياء افتراضيًا، آيات موثقة + عزو فقط) (مراحل 1–3).
+- `skills/character-beauty-law/` — جمال الشخصية أولًا، روبريك بروف فريم متوسط ≥8 ولا محور <7 قبل الكريدت (مراحل 3–5).
+- `skills/natural-colour-palettes/` (+ `references/palette-families.md`) — مكتبة باليتات طبيعية 60/30/10 بهيكسات مقفلة وقياس vivid-but-natural (مراحل 3–4).
+- `skills/anti-robotic-natural-motion/` — حركة طبيعية ضد الروبوتية، تسري على شخصيات Flow بلغة برومبت صريحة وبوابة فريمات (مراحل 4–6).
+- مدموجة بلا تكرار: تنويع زوايا الكاميرا داخل `skills/hollywood-camera-4cam/` §11، توصيل التشكيل/المصري/الآيات داخل `skills/arabic-tashkeel-prompts/` §13، أقفال الجمال/اللون/الحركة/الزاوية داخل `skills/continuity-transition/` §14 (+ إحالة في `continuity-director`).
+
 ### المهارات المرقّمة 01–07 (بوابات سريعة، دُمجت 2026-12-21)
 1. `skills/01-viral-story-and-hook/` — هندسة الفكرة، بطولة الـ8 هوكات، فحص Frame 0، وبناء الـBeats بدون ملل.
 2. `skills/02-arabic-tashkeel-diacritizer/` — ضبط النطق العربي (وضع السكون `ْ` والشدة `ّ`، التمييز بين العامية المصرية والفصحى، وتصحيح أي برومبت جاهز). العمق القانوني: `arabic-tashkeel-prompts`.
@@ -77,4 +85,4 @@
 - `skills/viral/` — **138 مهارة** من viral-video-system بأسمائها + `emotions/` (14 ملف مشاعر).
 - `skills/viral-core/` — 11 مهارة أساسية منسوخة (hook-taxonomy-mandatory، viral-thumbnails، legendary-viral-shorts، full-cartoon-film-rehook-system، captions-artistry، retention-by-action، retention-satisfaction-signals، viral-mechanism-router، viral-probability-gate، incomplete-list-open-loop، virality-analyzer-pipeline)؛ و`keyword-outlier-recommendations` + `trending-caption-motion` نسختهما القانونية الواحدة في `skills/viral/` (مكررتان حرفيًا فلم تُنسخا مرتين).
 - قوالب فايرل: `templates/GEMINI_HOLLYWOOD_VIRAL_V3.md` + `templates/VIDEO_BRIEF.md`.
-- **المجاميع الكلية الآن:** 164 مهارة (14 سينمائية + 138 فايرل + 11 أساسية + best-change-council) + 14 مشاعر · 4 سكربتات · 6 قوالب.
+- **المجاميع الكلية الآن:** 169 مهارة (14 سينمائية + 5 منقولة من studio-stick-man-wow + 138 فايرل + 11 أساسية + best-change-council) + 14 مشاعر · 4 سكربتات · 6 قوالب · 210 ملفات.
