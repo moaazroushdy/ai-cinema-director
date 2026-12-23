@@ -181,3 +181,5 @@ story with no ambiguity — viewer comes to enjoy.
 Mounayri overlay: `skills/mounayri-content-engine/SKILL.md` for format/hypothesis/retention/funnel decisions.
 
 - **claude-content-team-14** (`skills/claude-content-team-14/SKILL.md`): 14 verified Claude content tools routed by stage — Apify/YouTube MCP success analysis Stage 0, /watch reference teardown, Shotcraft/OpenMotion/Stickman-Director/Remotion production, FFmpeg self-verify QC, Herk/Claude-Shorts editing; owner laws override tool defaults.
+
+- **youtube-agent-11** (2026-12-23): 11 YouTube skills studied full (plan/viral-outliers/script-hooks21/package/retention/shorts/edit/SEO/chapters/comments/audit), MIT source adapted own words, mapped to pipeline stages; owner laws override. `skills/youtube-agent-11/SKILL.md`
