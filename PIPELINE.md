@@ -161,9 +161,21 @@
 ### توصيل files.zip (2026-12-21، موافقة مالك بعد تنبيه أمان)
 `skills/ai-cinema-director/` نقطة دخول رئيسية فوق المراحل الـ12 (المجلس/حزمة السياق قانونيان) · `arabic-dialogue` + `tashkeel_check.py` ← مرحلة 3/G0 · `camera-coverage` ← مرحلة 4 · `flow-continuity` + `tail_frames.py` ← مرحلتا 5–6 · `prompt-qc` (بوابات 0/1/2) ← G0–G2 داخل QC_GATES · `profile/my-workflow.md` يُملأ من حزمة سياق مرحلة 0 · سجل كل فيلم في `projects/<film>/` (CONTEXT_PACKET + DECISIONS + log).
 
-
 ### توصيل بوابات الريج/الكاميرا/الرسمة (رفض المالك v3 — 2026-12-21)
 حركة غلط + كاميرا ضيقة دايمًا = مثال سلبي ذهبي. إلزامي افتراضيًا:
 - `skills/professional-rig-anatomy/` ← مراحل 3–6: نسب H معلنة، محاور مفاصل حقيقية، اتجاه الكف/الإبهام فيتو، تثبيت قدمين + ظل تلامس، فجوة=0، حركة ديزني-12 قابلة للقياس بلغة برومبت Flow وفحص فريمات.
 - `skills/camera-framing-distribution/` ← مرحلة 4 + إعادة تدقيق 7: واسع/كامل >=25% زمنًا، متوسط >=35%، MCU <=25%، قريب <=15%، لا أكثر من لقطتين ضيقتين متتاليتين، تأسيسية لكل مكان، خط عين y640 للقريب، هوك y300-420، كابشن y990-1240.
 - `skills/drawing-beauty-proof-gate/` ← مراحل 3–4: بروف lineup/turnaround/يد/وضعيات/تعبيرات/start frame، متوسط>=8 ولا محور<7 وتشريح+كف>=8 قبل حرق كريدت (اعتماد المجلس بحزمة سياق).
+
+## Visual story clarity + Arabic hair (owner v4, 2026-12-21)
+`skills/visual-story-clarity/` + `skills/arabic-character-hair/`
+mandatory: Stage 0–2 freeze who/where/want/problem/change/lesson +
+because-spine; Stage 3 CHARACTERS hair lock + lesson line said+shown;
+Stage 4 start-frame ambiguity audit (prop real-or-toy, glow source
+named, hero/door/house scale measured, silhouette 168px, Arabic
+hair); Stages 5–6 per-clip no scale/prop/hair drift; Stage 7
+mute-test retell on final (independent reviewer verbatim; confusion
+= FAIL, one-lever fix via council, retest). Drawings explain the
+story with no ambiguity — viewer comes to enjoy.
+
+Mounayri overlay: `skills/mounayri-content-engine/SKILL.md` for format/hypothesis/retention/funnel decisions.
