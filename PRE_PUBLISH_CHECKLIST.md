@@ -105,3 +105,9 @@ Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
 - [ ] Raw-vs-edited proof strip (same 3-5 timestamps + Frame 0) in
   package; Edited visibly beats Raw muted at 360p or one-lever fix done.
   -> `skills/raw-to-edited-layers/SKILL.md`
+
+<!-- visual-opening-moves:check -->
+- [ ] Opening move declared + proof strip Frame 0/0.5s/1s/2s: motion
+  starts Frame 0, resolves ≤1.2s, muted topic+stake+question readable,
+  eyes y≈640±20, hook pill uncovered, no red-zone content.
+  -> `skills/visual-opening-moves/SKILL.md`
