@@ -126,3 +126,10 @@ Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
 <!-- abdulrhman-cinematic-system -->
 ## AbdUlrh Man Cinematic System (2026-12-26)
 Skill: `skills/abdulrhman-cinematic-system/SKILL.md`. Routed here: PRIMARY cinematic §1-4 story/plan/voice/edit. Owner laws win; measure 24/48h.
+
+<!-- nostalgia-cycle-cinema:check -->
+## Nostalgia cycle check (owner order 2026-12-26)
+- [ ] Motif >=3 eras, mirror/reversal re-reads frame 1, original story.
+- [ ] Era colour + duration map declared; narration tashkeel PASS.
+- [ ] Music ordered-or-absent declared; AI disclosure set.
+  -> `skills/nostalgia-cycle-cinema/SKILL.md`
