@@ -183,3 +183,13 @@ Mounayri overlay: `skills/mounayri-content-engine/SKILL.md` for format/hypothesi
 - **claude-content-team-14** (`skills/claude-content-team-14/SKILL.md`): 14 verified Claude content tools routed by stage — Apify/YouTube MCP success analysis Stage 0, /watch reference teardown, Shotcraft/OpenMotion/Stickman-Director/Remotion production, FFmpeg self-verify QC, Herk/Claude-Shorts editing; owner laws override tool defaults.
 
 - **youtube-agent-11** (2026-12-23): 11 YouTube skills studied full (plan/viral-outliers/script-hooks21/package/retention/shorts/edit/SEO/chapters/comments/audit), MIT source adapted own words, mapped to pipeline stages; owner laws override. `skills/youtube-agent-11/SKILL.md`
+
+<!-- raw-to-edited-layers:v1 -->
+## Raw-to-Edited Layers — طبقات من الخام للممنتج (owner order 2026-12-26)
+Mandatory at edit/QC/pre-publish: load `skills/raw-to-edited-layers/SKILL.md`.
+5-layer gate Raw story → Captions → Zoom/pattern interrupts (visual change
+≤2-3s, no still >3s) → Graphics (purpose test, ≤3 elements) → BGM&SFX
+(music ONLY when owner ordered; Arabic veto stands). Raw-vs-edited
+before/after proof strip in package; one-variable 24/48h measurement.
+Never lowers captions-artistry/trending-caption-motion/hollywood-camera/
+sound-library-sfx/professional-montage rules.

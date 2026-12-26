@@ -96,3 +96,12 @@ reel gave positions qualitatively, pixels = measured MASTER 1080x1920):
   right rail x780-1080 below y840 — no text, no eyes/face-critical, no
   product-critical content there under any circumstances.
 Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
+
+## 14. Raw-to-edited layers — طبقات من الخام للممنتج
+- [ ] 5-layer gate PASS or declared N/A+reason: Raw story mute-clear,
+  Captions sync/safe-zone/anti-tofu, Zoom/interrupts (change ≤2-3s,
+  no still >3s), Graphics purpose test (≤3, legible 168px),
+  BGM&SFX (music only if ordered, ledger, -14 LUFS).
+- [ ] Raw-vs-edited proof strip (same 3-5 timestamps + Frame 0) in
+  package; Edited visibly beats Raw muted at 360p or one-lever fix done.
+  -> `skills/raw-to-edited-layers/SKILL.md`
