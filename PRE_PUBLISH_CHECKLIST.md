@@ -121,3 +121,8 @@ Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
 - [ ] Thumbnail/still image/cover passes S8: difference/result/pattern-break, <=4-word tension, stamp test.
 - [ ] Funnel look/stay/act; SEO keywords; CTA deliverable; variant/measurement declared 24/48h one variable.
   -> `skills/kienobi-content-system/SKILL.md`
+
+
+<!-- abdulrhman-cinematic-system -->
+## AbdUlrh Man Cinematic System (2026-12-26)
+Skill: `skills/abdulrhman-cinematic-system/SKILL.md`. Routed here: PRIMARY cinematic §1-4 story/plan/voice/edit. Owner laws win; measure 24/48h.

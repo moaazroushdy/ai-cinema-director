@@ -73,3 +73,8 @@ Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
 
 <!-- kienobi-content-system:v1 -->
 - Routing: kienobi-content-system umbrella (owner 2026-12-26) at every stage incl. thumbnail/still-image S8; `skills/kienobi-content-system/SKILL.md`.
+
+
+<!-- abdulrhman-cinematic-system -->
+## AbdUlrh Man Cinematic System (2026-12-26)
+Skill: `skills/abdulrhman-cinematic-system/SKILL.md`. Routed here: PRIMARY cinematic §1-4 story/plan/voice/edit. Owner laws win; measure 24/48h.
