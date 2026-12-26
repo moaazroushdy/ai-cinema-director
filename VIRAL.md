@@ -283,3 +283,6 @@ reel gave positions qualitatively, pixels = measured MASTER 1080x1920):
   right rail x780-1080 below y840 — no text, no eyes/face-critical, no
   product-critical content there under any circumstances.
 Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
+
+<!-- kienobi-content-system:v1 -->
+- **kienobi-content-system** (owner 2026-12-26): umbrella over Stage 0 outlier research, hook stacking, 3E mix, B-roll/asset banking, batch/double-down/trial, still-image/thumbnail S8, editing-robot style-guide pipeline. Load `skills/kienobi-content-system/SKILL.md` at every stage; never lowers Arabic veto/music law/safe zones/beauty gate.

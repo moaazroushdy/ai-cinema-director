@@ -70,3 +70,6 @@ reel gave positions qualitatively, pixels = measured MASTER 1080x1920):
   right rail x780-1080 below y840 — no text, no eyes/face-critical, no
   product-critical content there under any circumstances.
 Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
+
+<!-- kienobi-content-system:v1 -->
+- Routing: kienobi-content-system umbrella (owner 2026-12-26) at every stage incl. thumbnail/still-image S8; `skills/kienobi-content-system/SKILL.md`.

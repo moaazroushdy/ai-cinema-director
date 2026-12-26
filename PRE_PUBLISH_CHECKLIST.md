@@ -111,3 +111,13 @@ Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
   starts Frame 0, resolves ≤1.2s, muted topic+stake+question readable,
   eyes y≈640±20, hook pill uncovered, no red-zone content.
   -> `skills/visual-opening-moves/SKILL.md`
+
+<!-- kienobi-content-system:check -->
+## 15. Kienobi system check (owner order 2026-12-26)
+- [ ] Outlier source + multiple declared (5x/small-creator) or declared none; structure stolen named, content ours.
+- [ ] `e_type:` declared; weekly mix not single-E.
+- [ ] Hook stacked visual+verbal+audio aligned; specificity+outcome+tension; promise paid off in film.
+- [ ] B-roll/asset-bank coverage Wide/Medium/Tight or declared why not; raw-to-edited layers PASS.
+- [ ] Thumbnail/still image/cover passes S8: difference/result/pattern-break, <=4-word tension, stamp test.
+- [ ] Funnel look/stay/act; SEO keywords; CTA deliverable; variant/measurement declared 24/48h one variable.
+  -> `skills/kienobi-content-system/SKILL.md`
