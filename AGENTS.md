@@ -78,3 +78,6 @@ Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
 <!-- abdulrhman-cinematic-system -->
 ## AbdUlrh Man Cinematic System (2026-12-26)
 Skill: `skills/abdulrhman-cinematic-system/SKILL.md`. Routed here: PRIMARY cinematic §1-4 story/plan/voice/edit. Owner laws win; measure 24/48h.
+
+<!-- nostalgia-cycle-cinema:v1 -->
+- Routing: nostalgia-cycle-cinema (owner 2026-12-26) Stages 0-3 scenario, 4-5 era colour/continuity, 7 rhythm/music; `skills/nostalgia-cycle-cinema/SKILL.md`.
