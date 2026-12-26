@@ -214,3 +214,7 @@ Stage 0/idea: `outlier_source:` + multiple (5x rule, small creators <200K) or de
 <!-- abdulrhman-cinematic-system -->
 ## AbdUlrh Man Cinematic System (2026-12-26)
 Skill: `skills/abdulrhman-cinematic-system/SKILL.md`. Routed here: PRIMARY cinematic §1-4 story/plan/voice/edit. Owner laws win; measure 24/48h.
+
+<!-- nostalgia-cycle-cinema:v1 -->
+## Nostalgia Cycle Cinema — سينما الحنين والدورة (owner order 2026-12-26)
+Mandatory for nostalgia/memory/cycle films: load `skills/nostalgia-cycle-cinema/SKILL.md` (frame-measured AbdUlrh Man anchor: 157.5s, 29 shots avg 5.43s, ~79wpm, era colour script). Stage 0-3 shared_memory/motif/sensory/cycle/reversal declared; Stage 4-5 era HEX + object grammar + chaining; Stage 7 duration recipe, music only when ordered. Cross-link abdulrhman-cinematic-system; owner laws win.
