@@ -291,3 +291,7 @@ Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
 <!-- abdulrhman-cinematic-system -->
 ## AbdUlrh Man Cinematic System (2026-12-26)
 Skill: `skills/abdulrhman-cinematic-system/SKILL.md`. Routed here: PRIMARY cinematic §1-4 story/plan/voice/edit. Owner laws win; measure 24/48h.
+
+<!-- nostalgia-cycle-cinema:v1 -->
+## Nostalgia Cycle Cinema (owner order 2026-12-26)
+Memory-hook packaging: motif + two generations Frame 0, testimonial pinned comment, measure shares/comments-per-1k 24/48h. `skills/nostalgia-cycle-cinema/SKILL.md`; score report-only.
