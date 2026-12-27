@@ -218,3 +218,9 @@ Skill: `skills/abdulrhman-cinematic-system/SKILL.md`. Routed here: PRIMARY cinem
 <!-- nostalgia-cycle-cinema:v1 -->
 ## Nostalgia Cycle Cinema — سينما الحنين والدورة (owner order 2026-12-26)
 Mandatory for nostalgia/memory/cycle films: load `skills/nostalgia-cycle-cinema/SKILL.md` (frame-measured AbdUlrh Man anchor: 157.5s, 29 shots avg 5.43s, ~79wpm, era colour script). Stage 0-3 shared_memory/motif/sensory/cycle/reversal declared; Stage 4-5 era HEX + object grammar + chaining; Stage 7 duration recipe, music only when ordered. Cross-link abdulrhman-cinematic-system; owner laws win.
+
+
+<!-- ace-music-production -->
+## ACE Music (owner 2026-12-27)
+Music generation via ACE Music V1 Flash fork + Colab T4 notebook, skill `ace-music-production`: Egyptian lyrics, style formula, 3-seed tournament, Arabic ear veto, -14 LUFS, licence check. Music ONLY when owner orders; never with Quran recitation.
+
